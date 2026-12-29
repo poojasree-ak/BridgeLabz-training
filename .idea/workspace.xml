@@ -5,76 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="423cdf60-e4cd-443f-95b7-ff4f04144607" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/AddNumbers.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/AverageOfThreeNumbers.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/CircleArea.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/CylinderVolume.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/KilometerToMiles.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/PowerCalculation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/RectanglePerimeter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/SimpleInterest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/Temperature.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/basis/WelcomeToBridgeLabz.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/DivisibleByFive.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/EmployeeBonus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/FactorialFor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/FactorialWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/FirstNumberSmallest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/LargestOfThree.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/MultiplicationTable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/NaturalNumberSum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/NaturalNumberSumFor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/NaturalNumberSumWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/OddEvenNumbers.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/PositiveNegativeZero.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/RocketCountdownFor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/RocketCountdownWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/SpringSeason.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/SumUntilZero.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/SumUntilZeroOrNegative.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow1/VotingEligibility.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/EmployeeBonus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/FactorsOfNumber.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/FactorsWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/FizzBuzzFor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/FizzBuzzWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/FriendsComparison.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/GreatestFactorFor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/GreatestFactorWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/MultiplesBelow100.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/MultiplesBelow100While.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/MultiplicationTable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/OddEvenNumbers.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/PowerCalculationLoop.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/controlFlow2/PowerCalculationWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/CelsiusToFahrenheit.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/ChocolateDistribution.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/DoubleOpt.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/FahrenheitToCelsius.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/IntOperation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/PoundsToKilograms.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/QuotientRemainder.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/SimpleInterestCalculator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/SwapNumbers.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/TotalIncome.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/TravelComputationInput.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level2/TriangleRunning.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/AgeCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/AgeCalculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/AverageMarks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/AverageMarks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/Calculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/Calculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/DiscountCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/DiscountCalculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/DistanceConverter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/DistanceConverter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/EarthVolume.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/EarthVolume.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/FeetToYardsMiles.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/FeetToYardsMiles.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/HandshakeCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/HandshakeCalculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/HeightConverter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/HeightConverter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/KilometerToMiles.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/KilometerToMiles.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/PenDistribution.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/PenDistribution.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/ProfitLoss.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/ProfitLoss.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/PurchasePriceCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/PurchasePriceCalculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/SquareSideCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/SquareSideCalculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/TriangleAreaCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/TriangleAreaCalculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/capgemini/training/UserDiscountCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/programmingelement/Level1/UserDiscountCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/capgemini/training/arrays/Level1/VotingEligibility.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -85,6 +17,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="package-info" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -93,61 +26,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3972745342422823" />
-      <entry key="MS500" value="3.4070350689135007" />
-      <entry key="S2" value="6.114877963202627" />
-      <entry key="S5" value="7.150136617243808" />
-      <entry key="S10" value="7.627014967665843" />
-      <entry key="S30" value="9.94334089661537" />
-      <entry key="S60" value="13.680526693409462" />
-      <entry key="M2" value="19.870479734143622" />
-      <entry key="M5" value="29.349518957216013" />
-      <entry key="M10" value="34.74006966863603" />
-      <entry key="M15" value="36.920890771810996" />
-      <entry key="M30" value="39.33181227921421" />
-      <entry key="H1" value="40.63277804697876" />
-      <entry key="H2" value="41.575244402636606" />
-      <entry key="H4" value="46.39609563762102" />
-      <entry key="D1" value="93.97299665955299" />
-      <entry key="W1" value="120.43623739749084" />
+      <entry key="MS100" value="1.0000000407111722" />
+      <entry key="MS500" value="1.0332615682016675" />
+      <entry key="S2" value="1.4270656513051652" />
+      <entry key="S5" value="1.7297130205337996" />
+      <entry key="S10" value="2.105222642594364" />
+      <entry key="S30" value="5.012113012185533" />
+      <entry key="S60" value="11.158103781327156" />
+      <entry key="M2" value="22.750358425929644" />
+      <entry key="M5" value="42.256580260574275" />
+      <entry key="M10" value="54.15936910594617" />
+      <entry key="M15" value="59.124728833649506" />
+      <entry key="M30" value="64.70945565400416" />
+      <entry key="H1" value="68.02391472244886" />
+      <entry key="H2" value="74.45546384679852" />
+      <entry key="H4" value="93.57992134394006" />
+      <entry key="D1" value="188.12611282535354" />
+      <entry key="W1" value="241.32266609313064" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.5592814890529345E-99" />
+      <entry key="MS500" value="1.7321476327963564E-20" />
+      <entry key="S2" value="1.1472187410254856E-5" />
+      <entry key="S5" value="0.010572762370385127" />
+      <entry key="S10" value="0.10575031989294335" />
+      <entry key="S30" value="0.6612763236482027" />
+      <entry key="S60" value="1.3035452402874623" />
+      <entry key="M2" value="2.13409139206496" />
+      <entry key="M5" value="3.536274266923378" />
+      <entry key="M10" value="4.499409645484184" />
+      <entry key="M15" value="4.9257530907775005" />
+      <entry key="M30" value="5.421579395101827" />
+      <entry key="H1" value="5.6995509982395305" />
+      <entry key="H2" value="5.846842358928057" />
+      <entry key="H4" value="5.922671848734756" />
+      <entry key="D1" value="5.987006509680641" />
+      <entry key="W1" value="5.998141185932539" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1614940954282842" />
-      <entry key="MS500" value="3.255004972696009" />
-      <entry key="S2" value="6.042525236455506" />
-      <entry key="S5" value="7.116449249031902" />
-      <entry key="S10" value="7.609172932558623" />
-      <entry key="S30" value="9.936096101427152" />
-      <entry key="S60" value="13.674832406647395" />
-      <entry key="M2" value="19.864707415145983" />
-      <entry key="M5" value="29.34496892603318" />
-      <entry key="M10" value="34.73710171036057" />
-      <entry key="M15" value="36.918720261117905" />
-      <entry key="M30" value="39.3306195775054" />
-      <entry key="H1" value="40.63215244562908" />
-      <entry key="H2" value="41.574923243668344" />
-      <entry key="H4" value="46.395927009313134" />
-      <entry key="D1" value="93.97295753289993" />
-      <entry key="W1" value="120.43623094329168" />
+      <entry key="MS100" value="9.791793933806654E-6" />
+      <entry key="MS500" value="0.10751255969874024" />
+      <entry key="S2" value="0.8602041915743608" />
+      <entry key="S5" value="1.4372220595783483" />
+      <entry key="S10" value="2.0298785807687136" />
+      <entry key="S30" value="5.550322555386106" />
+      <entry key="S60" value="12.32215708540889" />
+      <entry key="M2" value="24.72494817090665" />
+      <entry key="M5" value="45.65792513793938" />
+      <entry key="M10" value="58.56778187005714" />
+      <entry key="M15" value="63.98308693050549" />
+      <entry key="M30" value="70.09349865320851" />
+      <entry key="H1" value="73.703635483882" />
+      <entry key="H2" value="80.2920920037331" />
+      <entry key="H4" value="99.49737632263584" />
+      <entry key="D1" value="194.1122113147516" />
+      <entry key="W1" value="247.32067524834747" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -164,19 +97,20 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.VotingEligibility.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "feature/programming-element-level1",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/Admin/Downloads/BridgeLabz-training/src/main/java/com/capgemini/training/controlFlow2",
+    "last_opened_file_path": "C:/Users/Admin/Downloads/BridgeLabz-training/src/main/java/com/capgemini/training/controlFlow3",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
+    "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "preferences.lookFeel"
@@ -184,12 +118,27 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Admin\Downloads\BridgeLabz-training\src\main\java\com\capgemini\training\controlFlow3" />
+      <recent name="C:\Users\Admin\Downloads\BridgeLabz-training\src\main\java\com\capgemini\training\controlFlow2" />
       <recent name="C:\Users\Admin\Downloads\BridgeLabz-training\src\main\java\com\capgemini\training\controlFlow1" />
       <recent name="C:\Users\Admin\Downloads\BridgeLabz-training\src\main\java\com\capgemini\training\programmingelement\Level2" />
       <recent name="C:\Users\Admin\Downloads\BridgeLabz-training\src\main\java\com\capgemini\training\basis" />
     </key>
   </component>
   <component name="RunManager">
+    <configuration name="VotingEligibility" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.capgemini.training.arrays.Level1.VotingEligibility" />
+      <module name="BridgeLabz-training" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.capgemini.training.arrays.Level1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="JetRunConfigurationType">
       <method v="2">
         <option name="Make" enabled="true" />
@@ -199,6 +148,11 @@
       <option name="filePath" />
       <method v="2" />
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.VotingEligibility" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
